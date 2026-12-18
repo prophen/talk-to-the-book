@@ -16,13 +16,13 @@ export const VOICE_PRESETS: VoicePreset[] = [
     note: "Calm narration, good default for hearing a draft back.",
   },
   {
-    id: "EXAVITQu4vr4xnSDxMaL",
-    label: "Sarah",
-    note: "Warm and even, closer to a reading voice.",
+    id: "OZ0L6eISlOejga3XjDFt",
+    label: "Talia",
+    note: "Warm, soft narration.",
   },
   {
-    id: "onwK4e9ZLuTAKqWW03F9",
-    label: "Daniel",
-    note: "Steadier, newsreader pace, useful contrast when editing.",
+    id: "fnYMz3F5gMEDGMWcH1ex",
+    label: "Finley",
+    note: "Clear, articulate narration.",
   },
 ];
